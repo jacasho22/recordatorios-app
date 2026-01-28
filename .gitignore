@@ -1,0 +1,36 @@
+# Archivos del sistema y desarrollo
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+*.swo
+*~
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-*
+
+# Node modules (por si usas npm en futuro)
+node_modules/
+npm-debug.log*
+
+# Archivos temporales
+*.tmp
+.cache/
+
+# Python (servidor local)
+__pycache__/
+*.py[cod]
+
+# Backup files
+*.bak
+*.backup
+
+# Sistema Windows
+desktop.ini
+$RECYCLE.BIN/
+
+# Archivos de test
+test/
+*.test.js

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#007AFF">
+    <title>Offline - Recordatorios</title>
+    <link rel="stylesheet" href="/css/tokens.css">
+    <link rel="stylesheet" href="/css/base.css">
+</head>
+<body>
+    <div style="
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        text-align: center;
+        padding: var(--space-8);
+        background: var(--bg-primary);
+    ">
+        <div style="font-size: 80px; margin-bottom: var(--space-6);">📡</div>
+        <h1 style="font-size: var(--font-size-2xl); margin-bottom: var(--space-4); color: var(--text-primary);">
+            Sin conexión
+        </h1>
+        <p style="color: var(--text-secondary); max-width: 400px; margin-bottom: var(--space-8);">
+            No hay conexión a internet. Pero no te preocupes, 
+            tus recordatorios guardados siguen disponibles localmente.
+        </p>
+        <button 
+            onclick="window.location.reload()" 
+            style="
+                padding: var(--space-4) var(--space-8);
+                background: var(--color-primary);
+                color: white;
+                border: none;
+                border-radius: var(--radius-md);
+                font-size: var(--font-size-base);
+                font-weight: var(--font-weight-medium);
+                cursor: pointer;
+            "
+        >
+            Reintentar
+        </button>
+    </div>
+</body>
+</html>

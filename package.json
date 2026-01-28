@@ -1,0 +1,20 @@
+{
+  "name": "recordatorios-pwa",
+  "version": "1.0.0",
+  "description": "PWA de recordatorios optimizada para iPhone",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx serve .",
+    "dev": "npx live-server ."
+  },
+  "keywords": [
+    "pwa",
+    "reminders",
+    "notifications",
+    "offline-first",
+    "ios"
+  ],
+  "author": "Tu Nombre",
+  "license": "MIT"
+}
