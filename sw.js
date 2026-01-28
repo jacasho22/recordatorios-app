@@ -4,23 +4,26 @@
  */
 
 const CACHE_NAME = "reminders-v1";
-const OFFLINE_URL = "/offline.html";
+const OFFLINE_URL = "/recordatorios-app/offline.html";
+
+// Base path para GitHub Pages
+const BASE_PATH = "/recordatorios-app";
 
 // Archivos esenciales para cachear
 const ESSENTIAL_FILES = [
-  "/",
-  "/index.html",
-  "/manifest.json",
-  "/css/tokens.css",
-  "/css/base.css",
-  "/css/components.css",
-  "/css/views.css",
-  "/js/app.js",
-  "/js/router.js",
-  "/js/db.js",
-  "/js/notifications.js",
-  "/js/scheduler.js",
-  "/js/utils.js",
+  `${BASE_PATH}/`,
+  `${BASE_PATH}/index.html`,
+  `${BASE_PATH}/manifest.json`,
+  `${BASE_PATH}/css/tokens.css`,
+  `${BASE_PATH}/css/base.css`,
+  `${BASE_PATH}/css/components.css`,
+  `${BASE_PATH}/css/views.css`,
+  `${BASE_PATH}/js/app.js`,
+  `${BASE_PATH}/js/router.js`,
+  `${BASE_PATH}/js/db.js`,
+  `${BASE_PATH}/js/notifications.js`,
+  `${BASE_PATH}/js/scheduler.js`,
+  `${BASE_PATH}/js/utils.js`,
 ];
 
 // ===================================
